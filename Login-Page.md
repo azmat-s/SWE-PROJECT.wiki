@@ -1,0 +1,3 @@
+![Login](https://github.com/user-attachments/assets/8d2911c6-1fdc-44fe-aa6c-0ed6e0f30487)
+
+The MatchWise login page presents a minimal and professional card-style layout centered on the screen, featuring the platform’s logo at the top along with the subtitle “AI-driven Job Matching Platform.” Users can toggle between Recruiter and Job Seeker modes using two clearly styled tabs. The form includes dedicated input fields for email and password, along with options such as “Remember me” and a “Forgot Password?” link for account recovery. A prominent Login button enables authentication, and a footer message offers a quick link to sign up for new users. The page also includes a subtle “Back to Home” link at the top-left, allowing users to easily return to the landing page.
