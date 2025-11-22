@@ -1,0 +1,4 @@
+
+<img width="1277" height="674" alt="image" src="https://github.com/user-attachments/assets/b6f05e12-2e8b-4a53-8b34-04d641c54d32" />
+
+The View Jobs page provides recruiters with a structured overview of all their posted positions, displayed in a clean table that lists each job’s title, location, number of applications, posted date, and current status. A “Post New Job” button at the top-right offers quick access to creating additional postings. Each job row includes an actions menu that allows recruiters to view job details, review candidates, update job status, or close the job entirely. The left sidebar enables easy navigation back to the dashboard, job posting, or messages, while the main content focuses on helping recruiters efficiently monitor and manage their active job listings.
