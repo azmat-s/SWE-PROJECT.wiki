@@ -1,0 +1,4 @@
+
+<img width="1216" height="470" alt="image" src="https://github.com/user-attachments/assets/9e3d3ca4-471e-496b-a38d-a0a3388bc410" />
+
+The Post a New Job page provides recruiters with a clean and intuitive form to create new job listings, presented within a centered card layout for easy focus. The page includes fields for essential job details such as title, description, and required skills, with an “AI Assist” button available to help generate or refine job descriptions automatically. Additional fields for responsibilities, requirements, location, job type, salary, and application questions appear as the recruiter scrolls through the form. The left sidebar offers quick navigation back to the dashboard, job listings, or messages. Overall, the page makes it simple for recruiters to craft detailed job posts and publish them efficiently.
